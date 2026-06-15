@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.svg" alt="dwatch" width="96" height="96">
+</p>
+
 # dwatch
 
 Track disk space growth over time. `dwatch` takes periodic snapshots of directory sizes and shows you what is growing — by bytes, percentage, or daily rate.
